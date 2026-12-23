@@ -1,0 +1,16 @@
+Rank,Original_Feature,Importance
+1,stab.glu,0.6246759594734153
+2,age,0.24728105271809436
+3,chol,0.07413206933150446
+4,bp.1s,0.0389023678991603
+5,waist,0.015008550577825987
+6,bp.1d,0.0
+7,frame,0.0
+8,hdl,0.0
+9,gender,0.0
+10,height,0.0
+11,hip,0.0
+12,ratio,0.0
+13,location,0.0
+14,time.ppn,0.0
+15,weight,0.0

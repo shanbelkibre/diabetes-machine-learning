@@ -1,0 +1,42 @@
+{
+  "selected_model": "AdaBoost",
+  "selection_criterion": "5-fold StratifiedKFold mean CV F1-score (secondary: mean CV Recall) on training set only",
+  "models": {
+    "Dummy Classifier": {
+      "filename": "dummy_classifier.joblib",
+      "estimator": "DummyClassifier"
+    },
+    "Logistic Regression": {
+      "filename": "logistic_regression.joblib",
+      "estimator": "LogisticRegression"
+    },
+    "K-Nearest Neighbors": {
+      "filename": "k_nearest_neighbors.joblib",
+      "estimator": "KNeighborsClassifier"
+    },
+    "Decision Tree": {
+      "filename": "decision_tree.joblib",
+      "estimator": "DecisionTreeClassifier"
+    },
+    "Random Forest": {
+      "filename": "random_forest.joblib",
+      "estimator": "RandomForestClassifier"
+    },
+    "Gradient Boosting": {
+      "filename": "gradient_boosting.joblib",
+      "estimator": "GradientBoostingClassifier"
+    },
+    "XGBoost": {
+      "filename": "xgboost.joblib",
+      "estimator": "XGBClassifier"
+    },
+    "CatBoost": {
+      "filename": "catboost.joblib",
+      "estimator": "CatBoostClassifier"
+    },
+    "AdaBoost": {
+      "filename": "adaboost.joblib",
+      "estimator": "AdaBoostClassifier"
+    }
+  }
+}
