@@ -1,0 +1,12 @@
+Model,MAE,MSE,RMSE,R2,Notes
+Random Forest Regression,1.009,,1.761,0.535,MSE not printed in original notebook; preserved from archive outputs
+Gradient Boosting Regression,1.035,,1.773,0.528,MSE not printed in original notebook; preserved from archive outputs
+Lasso Regression,1.017,,1.778,0.526,MSE not printed in original notebook; preserved from archive outputs
+AdaBoost Regression,1.017,,1.78,0.525,MSE not printed in original notebook; preserved from archive outputs
+CatBoost Regression,1.02,,1.789,0.52,MSE not printed in original notebook; preserved from archive outputs
+ElasticNet Regression,1.037,,1.807,0.51,MSE not printed in original notebook; preserved from archive outputs
+XGBoost Regression,1.039,,1.812,0.508,MSE not printed in original notebook; preserved from archive outputs
+Ridge Regression,1.021,,1.831,0.497,MSE not printed in original notebook; preserved from archive outputs
+Linear Regression,1.021,,1.831,0.497,MSE not printed in original notebook; preserved from archive outputs
+KNN Regression,1.189,,1.994,0.404,MSE not printed in original notebook; preserved from archive outputs
+Decision Tree Regression,1.304,,2.083,0.349,MSE not printed in original notebook; preserved from archive outputs
